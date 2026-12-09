@@ -93,126 +93,140 @@ h-6" aria-hidden="true" aria-label="y-axis tick"/>
     </g>
     <text y=".71em" aria-label="y-axis label" text-anchor="start" transform="translate(3 3)">↑ Karma vestiges (30 days)</text>
     <path fill="none" stroke="currentColor" d="
-M129.33
+M123.23
 410
 v6
-m77.682
+m70.847
 -6
 v6
-m75.176
+m68.563
 -6
 v6
-m77.682
+m70.847
 -6
 v6
-m75.177
+m68.563
 -6
 v6
-m77.683
+m70.847
 -6
 v6
-m77.682
+m70.848
 -6
 v6
-m75.176
+m68.562
 -6
 v6
-m77.682
+m70.848
+-6
+v6
+m68.562
 -6
 v6" aria-hidden="true" aria-label="x-axis tick"/>
     <g aria-label="x-axis tick label" font-variant="tabular-nums">
-        <text transform="translate(129.33 419)"><tspan x="0" y=".71em">Mar</tspan><tspan x="0" dy="1em">2026</tspan></text>
-        <text y=".71em" transform="translate(207.012 419)">Apr</text>
-        <text y=".71em" transform="translate(282.188 419)">May</text>
-        <text y=".71em" transform="translate(359.87 419)">Jun</text>
-        <text y=".71em" transform="translate(435.047 419)">Jul</text>
-        <text y=".71em" transform="translate(512.73 419)">Aug</text>
-        <text y=".71em" transform="translate(590.412 419)">Sep</text>
-        <text y=".71em" transform="translate(665.588 419)">Oct</text>
-        <text y=".71em" transform="translate(743.27 419)">Nov</text>
+        <text transform="translate(123.23 419)"><tspan x="0" y=".71em">Mar</tspan><tspan x="0" dy="1em">2026</tspan></text>
+        <text y=".71em" transform="translate(194.077 419)">Apr</text>
+        <text y=".71em" transform="translate(262.64 419)">May</text>
+        <text y=".71em" transform="translate(333.487 419)">Jun</text>
+        <text y=".71em" transform="translate(402.05 419)">Jul</text>
+        <text y=".71em" transform="translate(472.897 419)">Aug</text>
+        <text y=".71em" transform="translate(543.745 419)">Sep</text>
+        <text y=".71em" transform="translate(612.307 419)">Oct</text>
+        <text y=".71em" transform="translate(683.155 419)">Nov</text>
+        <text y=".71em" transform="translate(751.717 419)">Dec</text>
     </g>
     <path fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="
 M60
 410
-h5.012
-l1.67
+h4.571
+l1.523
 -116.667
-h10.024
-L78.376
+h9.142
+L76.76
 235
-H88.4
-l1.671
+h9.141
+l1.524
 -58.333
-h23.388
-l1.67
+h21.33
+l1.524
 116.666
-h10.024
-l1.671
+h9.142
+l1.523
 58.334
-h5.011
-l1.671
+h4.571
+l1.524
 -58.334
-h3.341
-l1.671
+h3.047
+l1.523
 58.334
-h16.706
-L156.894
+h15.236
+L148.369
 235
-h1.671
-l1.67
+h1.524
+l1.523
 -116.667
-h5.012
-L166.918
+h4.571
+L157.511
 60
-h13.364
-l1.671
+H169.7
+l1.523
 58.333
-h11.694
-L195.318
+h10.665
+L183.412
 60
-h8.353
-l1.67
+h7.618
+l1.524
 116.667
-h1.671
-l1.67
+h1.523
+l1.524
 116.666
-h5.012
-l1.671
+h4.571
+l1.523
 58.334
-h30.07
-l1.671
+h27.425
+l1.524
 -58.334
-h18.376
-L267.153
+h16.759
+L248.927
 235
-h23.388
-l1.671
+h21.331
+l1.523
 58.333
-h1.67
-l1.671
+h1.524
+l1.523
 58.334
-h18.376
-L315.6
+h16.76
+L293.112
 410
-h205.482
-l1.671
+h187.403
+l1.524
 -58.333
-h46.776
-L571.2
+H524.7
+L526.223
 410
-h148.682
-l1.671
+h135.601
+l1.524
 -58.333
-h18.376
-l1.671
+h16.759
+l1.524
 -58.334
-h3.341
-L746.612
+h3.047
+L686.202
 235
-h13.364
-l1.671
+h12.189
+l1.523
 -58.333
-h6.682
-L770
-235" aria-label="line"/>
+h6.095
+L707.532
+235
+h16.76
+l1.523
+58.333
+h3.048
+l1.523
+58.334
+h12.189
+L744.099
+410
+H770" aria-label="line"/>
 </svg>
